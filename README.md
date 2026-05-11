@@ -1,0 +1,2 @@
+# buy_zhipu_coding_plan
+一个抢购智谱coding plan的辅助tampermonkey脚本
